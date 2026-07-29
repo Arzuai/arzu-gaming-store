@@ -13,63 +13,64 @@
             --accent-cyan: #00f2fe;
             --accent-glow: rgba(0, 242, 254, 0.2);
             --text-main: #ffffff;
-            --text-muted: #94a3b8;
+            --text-muted: #9da3b8;
             --border-color: rgba(255, 255, 255, 0.08);
         }
         * { box-sizing: border-box; margin: 0; padding: 0; font-family: 'Inter', sans-serif; }
-        body { background-color: var(--bg-dark); color: var(--text-main); min-height: 100vh; display: flex; flex-direction: column; align-items: center; }
-        .container { width: 100%; max-width: 480px; padding: 20px; display: flex; flex-direction: column; gap: 24px; }
+        body { background-color: var(--bg-dark); color: var(--text-main); min-height: 100vh; display: flex; flex-direction: column; }
+        .container { width: 100%; max-width: 480px; padding: 20px; display: flex; flex-direction: column; gap: 24px; margin: 0 auto; }
         header { display: flex; justify-content: space-between; align-items: center; padding: 12px 0; border-bottom: 1px solid var(--border-color); }
         .logo-area { display: flex; align-items: center; gap: 12px; }
-        .logo-box { width: 42px; height: 42px; background: linear-gradient(135deg, var(--accent-cyan), var(--accent-gold)); border-radius: 10px; display: flex; align-items: center; justify-content: center; font-family: 'Rajdhani', sans-serif; font-weight: 700; font-size: 20px; color: #000; box-shadow: 0 0 15px var(--accent-glow); }
-        .logo-text h1 { font-family: 'Rajdhani', sans-serif; font-size: 18px; font-weight: 700; letter-spacing: 1px; color: var(--text-main); line-height: 1.1; }
-        .logo-text span { font-size: 10px; color: var(--accent-gold); letter-spacing: 2px; font-weight: 600; text-transform: uppercase; }
+        .logo-box { width: 42px; height: 42px; background: linear-gradient(135deg, var(--accent-cyan), var(--accent-gold)); border-radius: 12px; display: flex; align-items: center; justify-content: center; font-family: 'Rajdhani', sans-serif; font-size: 18px; font-weight: 700; color: #000; box-shadow: 0 0 15px var(--accent-glow); }
+        .logo-text { font-size: 10px; color: var(--text-muted); letter-spacing: 2px; font-weight: 600; text-transform: uppercase; }
+        .logo-text h1 { font-family: 'Rajdhani', sans-serif; font-size: 20px; color: var(--text-main); font-weight: 700; }
         .header-actions { display: flex; gap: 10px; align-items: center; }
-        .icon-btn { background: var(--bg-card); border: 1px solid var(--border-color); border-radius: 10px; padding: 8px 12px; color: var(--text-main); cursor: pointer; display: flex; align-items: center; gap: 6px; font-size: 13px; }
-        .user-pill { background: var(--bg-card); border: 1px solid var(--border-color); padding: 6px 12px; border-radius: 20px; display: flex; align-items: center; gap: 8px; font-size: 13px; font-weight: 500; }
+        .icon-btn { background: var(--bg-card); border: 1px solid var(--border-color); border-radius: 10px; padding: 8px 12px; color: var(--text-main); font-size: 13px; font-weight: 500; cursor: pointer; display: flex; align-items: center; gap: 6px; }
+        .user-pill { background: var(--bg-card); border: 1px solid var(--border-color); border-radius: 20px; padding: 6px 12px; display: flex; align-items: center; gap: 8px; font-size: 13px; font-weight: 500; }
         .user-pill img { width: 24px; height: 24px; border-radius: 50%; }
-        .hero { text-align: center; padding: 20px 0; }
-        .hero h2 { font-family: 'Rajdhani', sans-serif; font-size: 32px; font-weight: 700; line-height: 1.2; margin-bottom: 12px; }
+        .hero { text-align: center; padding: 10px 0; }
+        .hero h2 { font-family: 'Rajdhani', sans-serif; font-size: 28px; font-weight: 700; line-height: 1.2; margin-bottom: 8px; }
         .hero h2 span.gold { color: var(--accent-gold); }
         .hero h2 span.cyan { color: var(--accent-cyan); }
-        .hero p { color: var(--text-muted); font-size: 14px; line-height: 1.5; }
-        .section-title { font-family: 'Rajdhani', sans-serif; font-size: 20px; font-weight: 700; letter-spacing: 0.5px; margin-bottom: 12px; color: var(--text-main); }
-        .game-card { background: var(--bg-card); border: 1px solid var(--border-color); border-radius: 16px; padding: 16px; display: flex; flex-direction: column; gap: 14px; }
+        .hero p { color: var(--text-muted); font-size: 13px; line-height: 1.5; }
+        .section-title { font-family: 'Rajdhani', sans-serif; font-size: 18px; font-weight: 700; letter-spacing: 0.5px; margin-bottom: 12px; color: var(--text-main); }
+        .game-card { background: var(--bg-card); border: 1px solid var(--border-color); border-radius: 16px; padding: 16px; display: flex; flex-direction: column; gap: 14px; margin-bottom: 14px; }
         .game-info { display: flex; gap: 14px; align-items: center; }
         .game-icon { width: 60px; height: 60px; border-radius: 12px; object-fit: cover; border: 1px solid var(--border-color); }
         .game-details h3 { font-family: 'Rajdhani', sans-serif; font-size: 18px; font-weight: 700; }
         .game-details p { font-size: 12px; color: var(--text-muted); margin-top: 2px; }
-        .btn { background: linear-gradient(135deg, var(--accent-gold), #d49e1e); color: #000; border: none; padding: 12px; border-radius: 10px; font-weight: 700; font-size: 14px; cursor: pointer; text-align: center; text-transform: uppercase; }
-        .modal-overlay { position: fixed; top: 0; left: 0; width: 100%; height: 100%; background: rgba(10, 11, 16, 0.85); backdrop-filter: blur(8px); display: flex; justify-content: center; align-items: center; z-index: 1000; padding: 20px; }
-        .modal-card { background: var(--bg-card); border: 1px solid var(--border-color); width: 100%; max-width: 400px; border-radius: 20px; padding: 28px; display: flex; flex-direction: column; gap: 20px; text-align: center; }
-        .modal-logo { width: 56px; height: 56px; background: linear-gradient(135deg, var(--accent-cyan), var(--accent-gold)); border-radius: 14px; margin: 0 auto; display: flex; align-items: center; justify-content: center; font-family: 'Rajdhani', sans-serif; font-size: 26px; font-weight: 700; color: #000; }
+        .btn { background: linear-gradient(135deg, var(--accent-gold), #f39c12); color: #000; border: none; padding: 12px; border-radius: 12px; font-weight: 700; font-size: 14px; cursor: pointer; width: 100%; text-align: center; display: block; text-decoration: none; text-transform: uppercase; letter-spacing: 0.5px; }
+        .modal-overlay { position: fixed; top: 0; left: 0; width: 100%; height: 100%; background: rgba(10, 11, 16, 0.85); backdrop-filter: blur(5px); display: flex; align-items: center; justify-content: center; z-index: 1000; padding: 20px; }
+        .modal-card { background: var(--bg-card); border: 1px solid var(--border-color); border-radius: 20px; padding: 24px; width: 100%; max-width: 400px; display: flex; flex-direction: column; gap: 16px; text-align: center; }
+        .modal-logo { width: 56px; height: 56px; background: linear-gradient(135deg, var(--accent-cyan), var(--accent-gold)); border-radius: 16px; margin: 0 auto; display: flex; align-items: center; justify-content: center; font-family: 'Rajdhani', sans-serif; font-size: 24px; font-weight: 700; color: #000; box-shadow: 0 0 20px var(--accent-glow); }
         .modal-card h2 { font-family: 'Rajdhani', sans-serif; font-size: 22px; font-weight: 700; }
         .modal-card p { font-size: 13px; color: var(--text-muted); margin-top: -10px; }
-        .google-btn { background: #ffffff; color: #1f2937; border: none; padding: 12px 16px; border-radius: 12px; font-weight: 600; font-size: 14px; display: flex; align-items: center; justify-content: center; gap: 12px; cursor: pointer; }
+        .google-btn { background: #ffffff; color: #1f2937; border: none; padding: 12px 16px; border-radius: 12px; font-size: 14px; font-weight: 600; display: flex; align-items: center; justify-content: center; gap: 10px; cursor: pointer; width: 100%; }
         .google-btn img { width: 20px; height: 20px; }
         .hidden { display: none !important; }
-        footer { margin-top: auto; text-align: center; padding: 20px 0; font-size: 12px; color: var(--text-muted); border-top: 1px solid var(--border-color); width: 100%; }
+        footer { margin-top: auto; text-align: center; padding: 20px 0; font-size: 12px; color: var(--text-muted); border-top: 1px solid var(--border-color); }
     </style>
 </head>
 <body>
     <div id="authModal" class="modal-overlay">
         <div class="modal-card">
             <div class="modal-logo">AZ</div>
-            <div>
-                <h2>Welcome to ARZU Store</h2>
-                <p>Sign in with your Google account to access instant top-ups.</p>
-            </div>
+            <h2>Welcome to ARZU Store</h2>
+            <p>Sign in with your Google account to access instant top-ups.</p>
             <button class="google-btn" onclick="triggerGoogleLogin()">
                 <img src="https://www.svgrepo.com/show/475656/google-color.svg" alt="Google">
                 Sign in with Google
             </button>
         </div>
     </div>
+
     <div class="container">
         <header>
             <div class="logo-area">
                 <div class="logo-box">AZ</div>
-                <div class="logo-text"><h1>ARZU GAMING</h1><span>Store Top-Ups</span></div>
+                <div class="logo-text">
+                    <h1>ARZU GAMING</h1>Store Top-Ups
+                </div>
             </div>
             <div class="header-actions">
                 <button class="icon-btn" onclick="openWhatsApp()">💬 Chat</button>
@@ -78,63 +79,83 @@
                 </div>
             </div>
         </header>
+
         <section class="hero">
-            <h2>Top up <span class="gold">PUBG</span>, <span class="gold">Free Fire</span> & <span class="cyan">Yalla Ludo</span> in minutes.</h2>
+            <h2>Top up <span class="gold">PUBG</span> & <span class="cyan">Free Fire</span> Instantly</h2>
             <p>Manual EasyPaisa verification, real players behind every order, and delivery straight to your Game UID.</p>
         </section>
+
         <section>
-            <div class="section-title">Step 1: Choose Your Game</div>
-            <div style="display: flex; flex-direction: column; gap: 12px;">
-                <div class="game-card">
-                    <div class="game-info">
-                        <img class="game-icon" src="https://images.unsplash.com/photo-1542751371-adc38448a05e?w=150" alt="PUBG">
-                        <div class="game-details"><h3>PUBG Mobile UC</h3><p>Direct UID top-up with bonus UC.</p></div>
+            <h3 class="section-title">Step 1: Choose Your Game</h3>
+            
+            <div class="game-card">
+                <div class="game-info">
+                    <img src="https://images.unsplash.com/photo-1542751371-adc38448a05e?w=100&h=100&fit=crop" class="game-icon" alt="PUBG">
+                    <div class="game-details">
+                        <h3>PUBG Mobile UC</h3>
+                        <p>Direct UID top-up with bonus UC.</p>
                     </div>
-                    <button class="btn" onclick="selectGame('PUBG Mobile')">Select Packages</button>
                 </div>
-                <div class="game-card">
-                    <div class="game-info">
-                        <img class="game-icon" src="https://images.unsplash.com/photo-1511512578047-dfb367046420?w=150" alt="Free Fire">
-                        <div class="game-details"><h3>Free Fire Diamonds</h3><p>Character bundles, elite pass & diamonds.</p></div>
+                <button class="btn" onclick="selectGame('PUBG Mobile')">Select Packages</button>
+            </div>
+
+            <div class="game-card">
+                <div class="game-info">
+                    <img src="https://images.unsplash.com/photo-1511512578047-dfb367046420?w=100&h=100&fit=crop" class="game-icon" alt="Free Fire">
+                    <div class="game-details">
+                        <h3>Free Fire Diamonds</h3>
+                        <p>Character bundles, elite pass & diamonds.</p>
                     </div>
-                    <button class="btn" onclick="selectGame('Free Fire')">Select Packages</button>
                 </div>
-                <div class="game-card">
-                    <div class="game-info">
-                        <img class="game-icon" src="https://images.unsplash.com/photo-1612287230202-1ff1d85d1bdf?w=150" alt="Yalla Ludo">
-                        <div class="game-details"><h3>Yalla Ludo Diamonds</h3><p>Gold coins & diamond top-ups instantly.</p></div>
+                <button class="btn" onclick="selectGame('Free Fire')">Select Packages</button>
+            </div>
+
+            <div class="game-card">
+                <div class="game-info">
+                    <img src="https://images.unsplash.com/photo-1612287233002-91d0f53267c7?w=100&h=100&fit=crop" class="game-icon" alt="Yalla Ludo">
+                    <div class="game-details">
+                        <h3>Yalla Ludo Diamonds</h3>
+                        <p>Gold coins & diamond top-ups instantly.</p>
                     </div>
-                    <button class="btn" onclick="selectGame('Yalla Ludo')">Select Packages</button>
                 </div>
+                <button class="btn" onclick="selectGame('Yalla Ludo')">Select Packages</button>
             </div>
         </section>
-        <footer>&copy; 2026 ARZU Gaming Store. All rights reserved.</footer>
     </div>
+
+    <footer>
+        &copy; 2026 ARZU Gaming Store. All rights reserved.
+    </footer>
+
     <script>
-        window.addEventListener('DOMContentLoaded', () => {
-            const savedUser = localStorage.getItem('arzu_user');
-            if (savedUser) { showUserProfile(JSON.parse(savedUser)); }
-        });
         function triggerGoogleLogin() {
-            const simulatedEmail = prompt("Enter your Gmail address to sign in instantly:", "gamer@gmail.com");
-            if (simulatedEmail && simulatedEmail.includes('@')) {
-                const cleanName = simulatedEmail.split('@')[0];
-                const userData = { name: cleanName.charAt(0).toUpperCase() + cleanName.slice(1), email: simulatedEmail, picture: `https://api.dicebear.com/7.x/avataaars/svg?seed=${simulatedEmail}` };
-                localStorage.setItem('arzu_user', JSON.stringify(userData));
-                showUserProfile(userData);
-            } else if (simulatedEmail !== null) { alert("Please enter a valid Gmail address."); }
-        }
-        function showUserProfile(user) {
+            localStorage.setItem('arzu_user', JSON.stringify({ name: 'Gamer User', avatar: 'https://www.svgrepo.com/show/382109/male-avatar-boy-face-man-user-9.svg' }));
             document.getElementById('authModal').classList.add('hidden');
-            document.getElementById('userName').innerText = user.name;
-            document.getElementById('userAvatar').src = user.picture;
-            document.getElementById('userProfilePill').classList.remove('hidden');
+            let pill = document.getElementById('userProfilePill');
+            pill.classList.remove('hidden');
+            document.getElementById('userName').innerText = 'Gamer User';
+            document.getElementById('userAvatar').src = 'https://www.svgrepo.com/show/382109/male-avatar-boy-face-man-user-9.svg';
         }
+
+        window.onload = function() {
+            let saved = localStorage.getItem('arzu_user');
+            if(saved) {
+                let user = JSON.parse(saved);
+                document.getElementById('authModal').classList.add('hidden');
+                let pill = document.getElementById('userProfilePill');
+                pill.classList.remove('hidden');
+                document.getElementById('userName').innerText = user.name;
+                document.getElementById('userAvatar').src = user.avatar;
+            }
+        }
+
+        function openWhatsApp() {
+            window.open('https://wa.me/', '_blank');
+        }
+
         function selectGame(gameName) {
-            if (!localStorage.getItem('arzu_user')) { document.getElementById('authModal').classList.remove('hidden'); return; }
-            alert(`You selected ${gameName}. Proceeding to checkout and EasyPaisa payment gateway!`);
+            alert('You selected ' + gameName + '. Proceeding to checkout and EasyPaisa payment gateway!');
         }
-        function openWhatsApp() { window.open('https://wa.me/?text=Hello%20Arzu%20Gaming%20Store,%20I%20want%20to%20buy%20top-up.', '_blank'); }
     </script>
 </body>
 </html>
